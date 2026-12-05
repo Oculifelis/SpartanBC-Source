@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1
+
+- Added Spartan Weaponry Unofficial weapons on 26.2 and 26.3
+
 ## 0.3.0
 
 - Works with every Spartan Weaponry port, whichever one is installed: Spartan Weaponry Unofficial, the Vladeezy port, the sanufsoii Fabric port and the original mod on Forge 1.20.1.
