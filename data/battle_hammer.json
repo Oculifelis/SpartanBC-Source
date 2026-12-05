@@ -1,0 +1,16 @@
+{
+  "parent": "bettercombat:mace",
+  "attributes": {
+    "category": "hammer",
+    "attacks": [
+      {},
+      {},
+      {
+        "animation": "bettercombat:one_handed_slam",
+        "swing_sound": {
+          "id": "bettercombat:hammer_slam"
+        }
+      }
+    ]
+  }
+}
